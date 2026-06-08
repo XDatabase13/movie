@@ -1,0 +1,121 @@
+{
+  "domain": "名作映画",
+  "item_label": "映画",
+  "count": 30,
+  "fields": [
+    {
+      "name": "title",
+      "label": "タイトル",
+      "type": "string",
+      "is_primary": true,
+      "is_slug": false,
+      "is_filter": false
+    },
+    {
+      "name": "original_title",
+      "label": "原題",
+      "type": "string",
+      "is_primary": false,
+      "is_slug": true,
+      "is_filter": false
+    },
+    {
+      "name": "director",
+      "label": "監督",
+      "type": "string",
+      "is_primary": false,
+      "is_slug": false,
+      "is_filter": false
+    },
+    {
+      "name": "release_year",
+      "label": "公開年",
+      "type": "number",
+      "is_primary": false,
+      "is_slug": false,
+      "is_filter": false
+    },
+    {
+      "name": "genre",
+      "label": "ジャンル",
+      "type": "string",
+      "is_primary": false,
+      "is_slug": false,
+      "is_filter": true
+    },
+    {
+      "name": "country",
+      "label": "製作国",
+      "type": "string",
+      "is_primary": false,
+      "is_slug": false,
+      "is_filter": true
+    },
+    {
+      "name": "running_time_minutes",
+      "label": "上映時間(分)",
+      "type": "number",
+      "is_primary": false,
+      "is_slug": false,
+      "is_filter": false
+    },
+    {
+      "name": "imdb_rating",
+      "label": "IMDb評価",
+      "type": "number",
+      "is_primary": false,
+      "is_slug": false,
+      "is_filter": false
+    },
+    {
+      "name": "main_cast",
+      "label": "主要キャスト",
+      "type": "string",
+      "is_primary": false,
+      "is_slug": false,
+      "is_filter": false
+    }
+  ],
+  "categories": [
+    "ドラマ",
+    "SF",
+    "ファンタジー",
+    "コメディ",
+    "サスペンス",
+    "戦争"
+  ],
+  "filter_field": "genre",
+  "detail_sections": [
+    {
+      "key": "synopsis",
+      "label": "あらすじ",
+      "type": "paragraph"
+    },
+    {
+      "key": "background_production",
+      "label": "製作背景",
+      "type": "paragraph"
+    },
+    {
+      "key": "reception_awards",
+      "label": "評価・受賞歴",
+      "type": "paragraph"
+    },
+    {
+      "key": "key_themes",
+      "label": "テーマ・メッセージ",
+      "type": "paragraph"
+    }
+  ],
+  "data_constraints": [
+    "30件のアイテムは、20世紀に公開された世界中の名作映画から選定してください。ジャンル、製作国が多様になるようにしてください。",
+    "各映画のデータは正確な情報に基づいていること。",
+    "titleは日本語、original_titleは英語にしてください。",
+    "genreはcategoriesに指定されたジャンルから選んでください。複数該当する場合は最も適切なものを一つ選択してください。",
+    "main_castは主要な出演者3名程度をカンマ区切りで記載してください。",
+    "synopsisはネタバレを避けつつ、映画の魅力を伝えるように簡潔にまとめてください。",
+    "background_productionには、映画の制作にまつわる興味深いエピソード、撮影秘話、監督の意図などを記述してください。",
+    "reception_awardsには、主要な映画祭での受賞歴、著名な批評家からの評価、興行収入での成功などを記述してください。",
+    "key_themesには、映画が提示する普遍的なテーマ、メッセージ、社会への影響などを深く掘り下げて記述してください。"
+  ]
+}
